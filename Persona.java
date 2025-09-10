@@ -24,6 +24,11 @@ public class Persona{
     }
 
     public void setApellido(String apellido) {
+
+                
+    public Persona(String cedula, String nombre, String apellido){
+        this.cedula = cedula;
+        this.nombre = nombre;
         this.apellido = apellido;
     }
 }
